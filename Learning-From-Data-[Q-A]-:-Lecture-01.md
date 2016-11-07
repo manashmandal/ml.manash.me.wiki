@@ -58,8 +58,7 @@ Correct.This is a good point. Every time someone asks a question, the lecture nu
 
 They charged and repaid and maxed out, and all of this.And then they decide: is this a good customer or not?For those who were rejected, there's really no way to tell in this case whether they were falsely rejected, that they would have been good customers or not.Nonetheless, if you take the customer base that you have, and base your decision on it, the boundary works fairly decently.Actually, pretty decently, even for the other guys, because the other guys usually are deeper into the classification region than the boundary guys that you accepted, and turned out to be bad. But the point is well taken.The data set in this case is not completely representative, and there is a particular principle in learning that we'll talk about, which is sampling bias, that deals with this case.
 
-### Question 8 : So how do you decide how much amount of data that is required for
-a particular problem?
+### Question 8 : So how do you decide how much amount of data that is required for a particular problem?
 
 ### Answer:
 
