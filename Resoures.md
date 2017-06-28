@@ -1,0 +1,1 @@
+1. [Difference between Binomial and Bernoulli distribution](https://math.stackexchange.com/questions/838107/relationship-between-binomial-and-bernoulli)
