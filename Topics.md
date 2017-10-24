@@ -1,0 +1,1 @@
+* Isotropic Gaussian: https://math.stackexchange.com/questions/1991961/gaussian-distribution-is-isotropic
