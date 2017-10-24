@@ -1,1 +1,2 @@
 * Isotropic Gaussian: https://math.stackexchange.com/questions/1991961/gaussian-distribution-is-isotropic
+* Truncated Posterior: https://math.stackexchange.com/questions/573694/bayesian-posterior-with-truncated-normal-prior
